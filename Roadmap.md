@@ -61,7 +61,7 @@ interested in helping out with some project management, that would be huge 😄
 If you're interested in contributing, here's some ways to go about finding your
 way in:
 
-* Install `dep` (`go get -u github.com/golang/dep`), try it out on one of your
+* Install `dep` (`go get -u github.com/golang/dep/cmd/dep`), try it out on one of your
   projects, and get a feel for it.
 * Look through the epic issues linked above, and follow them down into the
   issues they link to.
