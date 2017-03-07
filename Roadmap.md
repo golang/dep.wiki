@@ -34,7 +34,7 @@ issues that we believe capture the work that needs doing for each phase:
     cross-compilability by default is crucial.
 * [Pre-toolchain release phase](https://github.com/golang/dep/labels/before-toolchain-release) (1.10 cycle, thru end 2017)
   * [Errors and failures](https://github.com/golang/dep/issues/288) - making
-    `dep`'s failure modes cmoprehensible for everyone.
+    `dep`'s failure modes comprehensible for everyone.
   * [Private/Enterprise patterns support](https://github.com/golang/dep/issues/286) - official tooling really
     needs to serve both the public and private use cases.
   * [Improved performance](https://github.com/golang/dep/issues/289) - `dep` is
