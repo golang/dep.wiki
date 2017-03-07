@@ -67,5 +67,5 @@ way in:
   issues they link to.
 * Join #vendor channel [in the Gophers
   slack](http://invite.slack.golangbridge.org/) to ask questions. We're nice,
-  and THERE ARE NO STUPID QUESTIONS!
+  and _there are no stupid questions!_
 * If it seems like something's missing from our plan, open an issue!
