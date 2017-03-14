@@ -25,7 +25,7 @@ issues that we believe capture the work that needs doing for each phase:
 * [Pre-merge phase](https://github.com/golang/dep/labels/before-merge-into-toolchain) (1.9 cycle, thru mid 2017):
   * [Stable manifest and lock files](https://github.com/golang/dep/issues/276) -
     `dep` can be used "for real" once the manifest and lock files are
-    stabilized. **Once this point is reached, it should be possible to use `dep` as your primary tool with forwards-compatibility, even after `dep` joins the toolchain.**
+    stabilized. **Once this point is reached, it should be OK to use `dep` as your primary tool.**
   * [Stable command set](https://github.com/golang/dep/issues/277) - all
     `dep` commands specced, defined, and implemented.
   * [Security model](https://github.com/golang/dep/issues/278) - security needs
