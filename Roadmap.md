@@ -45,7 +45,7 @@ issues that we believe capture the work that needs doing for each phase:
   * (More to come here soon - a proposal doc for fixing GOPATH is underway)
 
 **Please remember that finishing these issues does not guarantee `dep` will be
-merged.** No external code of this size or significance has ever been pulled
+accepted.** No external code of this size or significance has ever been pulled
 into the Go toolchain before, so everyone's kind of playing it by ear.
 
 We plan to keep this roadmap updated as things evolve.
