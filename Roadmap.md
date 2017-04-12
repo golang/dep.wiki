@@ -1,6 +1,6 @@
 # `dep` roadmap
 
-The goal with `dep` is to be merged into the `go` toolchain. That's the path
+The goal with `dep` is to be absorbed into the `go` toolchain. That's the path
 we're on, but **that outcome is not guaranteed**. It's going to be up to the
 Go community - you! - to see it through.
 
