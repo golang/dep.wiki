@@ -30,9 +30,9 @@ issues that we believe capture the work that needs doing for each phase:
     `dep` commands specced, defined, and implemented.
   * [Security model](https://github.com/golang/dep/issues/278) - security needs
     to come off the backburner, now.
+* [Pre-toolchain release phase](https://github.com/golang/dep/labels/before-toolchain-release) (1.10 cycle, thru end 2017)
   * [OS/Arch and build tags](https://github.com/golang/dep/issues/291) -
     cross-compilability by default is crucial.
-* [Pre-toolchain release phase](https://github.com/golang/dep/labels/before-toolchain-release) (1.10 cycle, thru end 2017)
   * [Errors and failures](https://github.com/golang/dep/issues/288) - making
     `dep`'s failure modes comprehensible for everyone.
   * [Private/Enterprise patterns support](https://github.com/golang/dep/issues/286) - official tooling really
