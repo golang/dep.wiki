@@ -23,7 +23,7 @@ We've created a bunch of [epic](https://github.com/golang/dep/labels/Epic)
 issues that we believe capture the work that needs doing for each phase:
 
 * [Pre-merge phase](https://github.com/golang/dep/labels/before-merge-into-toolchain) (1.9 cycle, thru mid 2017):
-  * [Stable manifest and lock files](https://github.com/golang/dep/issues/276) -
+  * ~~[Stable manifest and lock files](https://github.com/golang/dep/issues/276)~~ -
     `dep` can be used "for real" once the manifest and lock files are
     stabilized. **Once this point is reached, it should be OK to use `dep` as your primary tool.**
   * [Stable command set](https://github.com/golang/dep/issues/277) - all
@@ -42,7 +42,7 @@ issues that we believe capture the work that needs doing for each phase:
   * [cgo support](https://github.com/golang/dep/issues/269) - we've ignored cgo
     so far, but that can't continue.
 * Future phase (2018 and on):
-  * (More to come here soon - a proposal doc for fixing GOPATH is underway)
+  * Once `dep` is absorbed into the toolchain, transforming `GOPATH` becomes possible; [this proto-proposal](https://gist.github.com/sdboyer/def9b138af448f39300cb078b0e94cc3) is one form that might take.
 
 **Please remember that finishing these issues does not guarantee `dep` will be
 accepted.** No external code of this size or significance has ever been pulled
