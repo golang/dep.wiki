@@ -1,4 +1,4 @@
-_Note: this document is quite out of date, and with the announcement of vgo, other things have also changed. We're trying to get it updated, but there's a lot of moving parts to be planned around. We hope to update it by May, 2018. In the meantime, be assured that dep will be around until it no longer needs to be, and that we'll continue to work to improve it._
+_Note: this roadmap is quite out of date, and with the announcement of vgo, there are new externalities to consider. We're trying to this doc updated, but there's a lot of moving parts to be planned around first. We hope to update it by May, 2018. In the meantime, be assured that dep will be around until it no longer needs to be, and that we'll continue to work to improve it._
 
 # `dep` roadmap
 
